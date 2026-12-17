@@ -1,15 +1,32 @@
-![ · AI 应用开发](./header.svg)
+<!-- Layout adapted from https://github.com/DenverCoder1/DenverCoder1 -->
+<p align="center">
+  <img src="./header.svg" alt="AI Application Developer" width="490">
+</p>
 
-我用 **Python** 和 **Java** 开发 AI 应用。最近在做一个模拟面试官，让它能抓住回答里的细节继续追问。
+<details open>
+<summary><h2>精选项目</h2></summary>
 
-### [InterviewDrill](https://github.com/WanAn9966/interview-drill) · 语音模拟面试
+<p align="center">
+  <a href="https://github.com/WanAn9966/Luck-Flow"><img width="390" src="./profile/Luck-Flow.svg" alt="Luck-Flow · 企业活动管理系统，包含后台管理与 H5 活动页。"></a>
+  <a href="https://github.com/WanAn9966/zhang-ai-agent"><img width="390" src="./profile/zhang-ai-agent.svg" alt="zhang-ai-agent · 检索知识库、调用工具，支持流式对话和会话记忆。"></a>
+  <br>
+  <a href="https://github.com/WanAn9966/ai-customer-service"><img width="390" src="./profile/ai-customer-service.svg" alt="ai-customer-service · 电商售后客服，支持订单查询、政策问答和人工确认。"></a>
+  <a href="https://github.com/WanAn9966/Devil-Roulette"><img width="390" src="./profile/Devil-Roulette.svg" alt="Devil-Roulette · Java 控制台回合制游戏，包含人机对战和道具系统。"></a>
+</p>
+</details>
 
-给它一份简历和岗位描述，就能用语音练习面试。结束后，复盘报告会引用你的原话，逐题指出哪些细节值得补充。
+<details open>
+<summary><h2>技术栈</h2></summary>
 
-`Python` `FastAPI`　[追问逻辑](https://github.com/WanAn9966/interview-drill/blob/master/engine.py) · [评测样本](https://github.com/WanAn9966/interview-drill/blob/master/evals/seeds.json)
+<p align="center">
+  <img src="./profile/skills.svg" alt="Java / Python / Spring / FastAPI / Vue / MySQL / Redis / RabbitMQ / Docker" width="498">
+</p>
+</details>
 
-### [zhang-ai-agent](https://github.com/WanAn9966/zhang-ai-agent) · 问答智能体
+<details open>
+<summary><h2>贡献记录</h2></summary>
 
-用 Spring AI 搭建的智能体应用。它能检索 Markdown 文档来回答问题，也能按需搜索网页、整理资料并生成 PDF。
-
-`Java` `Spring AI`　[文档检索](https://github.com/WanAn9966/zhang-ai-agent/tree/main/src/main/java/com/yupi/yuaiagent/rag) · [工具调用](https://github.com/WanAn9966/zhang-ai-agent/blob/main/src/main/java/com/yupi/yuaiagent/agent/ToolCallAgent.java)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=WanAn9966&amp;theme=react&amp;hide_border=true&amp;background=1F222E&amp;stroke=555967&amp;ring=F85D7F&amp;fire=F8D866&amp;currStreakLabel=F85D7F&amp;sideLabels=FFFFFF&amp;dates=A5ADBA&amp;disable_animations=true" alt="GitHub 贡献总数、当前和最长连续贡献天数" width="495">
+</p>
+</details>
