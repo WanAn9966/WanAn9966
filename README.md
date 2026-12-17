@@ -24,9 +24,9 @@
   <img src="./profile/skills.svg" alt="Java / Python / Spring / FastAPI / Vue / MySQL / Redis / RabbitMQ / Docker" width="498">
 </p>
 
-- **后端服务**　用 Spring Boot 和 FastAPI 写接口，用 RabbitMQ 处理异步消息。
-- **智能体开发**　用 Spring AI 接入模型和工具，用 LangGraph 控制对话流程和人工确认。
-- **知识检索**　用 MySQL 保存知识库原文，在 Milvus 中结合关键词和向量检索售后条款。
+- **后端服务**　用 Spring Boot 和 FastAPI 开发接口，RabbitMQ 处理异步消息。
+- **智能体开发**　用 Spring AI 调用工具，用 LangGraph 编排对话和审批流程。
+- **知识检索**　MySQL 存储原文，Milvus 结合关键词和向量查找相关条款。
 </details>
 
 <details open>
