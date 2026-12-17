@@ -3,6 +3,11 @@
   <img src="./header.svg" alt="AI Application Developer" width="490">
 </p>
 
+我是 **2027 届软件工程专业应届生**，擅长用 **Java 和 Python** 开发后端服务和 AI 应用。
+
+- **全栈开发实习**　我把约 800 条历史工单和常见问题整理成知识库，做了一个能标明答案出处的工单助手。客服查找资料的平均用时从约 10 分钟缩短到 **2 分钟以内**。
+- **后端开发实习**　用户连点两次，库存也只能扣一次。我负责活动系统的库存扣减和接口幂等，核心接口在压测中稳定支撑 **约 2,300 QPS**。
+
 <details open>
 <summary><h2>精选项目</h2></summary>
 
@@ -22,9 +27,9 @@
   <img src="./profile/skills.svg" alt="Java / Python / Spring / FastAPI / Vue / MySQL / Redis / RabbitMQ / Docker" width="498">
 </p>
 
-- **后端服务**　用 Spring Boot 和 FastAPI 开发接口，RabbitMQ 处理异步消息。
-- **智能体开发**　用 Spring AI 调用工具，用 LangGraph 编排对话和审批流程。
-- **知识检索**　MySQL 存储原文，Milvus 结合关键词和向量查找相关条款。
+- **后端开发**　用 Spring Boot 和 FastAPI 构建服务，擅长排查 MySQL 慢查询、优化索引。
+- **并发与异步**　用 Redis 做缓存和限流，熟悉 RocketMQ 消息队列和 Celery 异步任务。
+- **AI 应用**　熟悉 Spring AI 和 LangGraph，擅长用混合检索和重排提升 RAG 的检索质量。
 </details>
 
 <details open>
