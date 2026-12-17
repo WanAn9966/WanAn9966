@@ -1,4 +1,4 @@
-![Zhang Bo · AI 应用开发](./header.svg)
+![ · AI 应用开发](./header.svg)
 
 我用 **Python** 和 **Java** 开发 AI 应用。最近在做一个模拟面试官，让它能抓住回答里的细节继续追问。
 
