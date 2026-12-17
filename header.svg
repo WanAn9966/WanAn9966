@@ -1,19 +1,20 @@
 <!-- https://github.com/DenverCoder1/readme-typing-svg/ -->
 <svg xmlns='http://www.w3.org/2000/svg'
     xmlns:xlink='http://www.w3.org/1999/xlink'
-    viewBox='0 0 490 50'
+    viewBox='0 0 440 54'
     style='background-color: #00000000;'
-    width='490px' height='50px'>
+    width='440px' height='54px'>
 
-    <title>AI Application Developer</title>
+    <title>Hello, world!</title>
     <style>
+      @media (prefers-color-scheme: dark) { text { fill: #b7cf96; } }
       @media (prefers-reduced-motion: no-preference) {
         tspan { animation: type 75ms steps(1, end) backwards; }
         @keyframes type { from { opacity: 0 } to { opacity: 1 } }
       }
     </style>
-    <text font-family='Consolas, monospace' font-weight='600' y='25' fill='#F85D7F' font-size='26'
+    <text font-family='Consolas, monospace' font-weight='600' y='27' fill='#567346' font-size='34'
         dominant-baseline='middle'
         x='50%' text-anchor='middle'
-        letter-spacing='normal'><tspan style="animation-delay:0ms">A</tspan><tspan style="animation-delay:13ms">I</tspan><tspan style="animation-delay:26ms">&#160;</tspan><tspan style="animation-delay:39ms">A</tspan><tspan style="animation-delay:52ms">p</tspan><tspan style="animation-delay:65ms">p</tspan><tspan style="animation-delay:78ms">l</tspan><tspan style="animation-delay:91ms">i</tspan><tspan style="animation-delay:104ms">c</tspan><tspan style="animation-delay:117ms">a</tspan><tspan style="animation-delay:130ms">t</tspan><tspan style="animation-delay:143ms">i</tspan><tspan style="animation-delay:156ms">o</tspan><tspan style="animation-delay:169ms">n</tspan><tspan style="animation-delay:182ms">&#160;</tspan><tspan style="animation-delay:195ms">D</tspan><tspan style="animation-delay:208ms">e</tspan><tspan style="animation-delay:221ms">v</tspan><tspan style="animation-delay:234ms">e</tspan><tspan style="animation-delay:247ms">l</tspan><tspan style="animation-delay:260ms">o</tspan><tspan style="animation-delay:273ms">p</tspan><tspan style="animation-delay:286ms">e</tspan><tspan style="animation-delay:299ms">r</tspan></text>
+        letter-spacing='normal'><tspan style="animation-delay:0ms">H</tspan><tspan style="animation-delay:22ms">e</tspan><tspan style="animation-delay:44ms">l</tspan><tspan style="animation-delay:66ms">l</tspan><tspan style="animation-delay:88ms">o</tspan><tspan style="animation-delay:110ms">,</tspan><tspan style="animation-delay:132ms">&#160;</tspan><tspan style="animation-delay:154ms">w</tspan><tspan style="animation-delay:176ms">o</tspan><tspan style="animation-delay:198ms">r</tspan><tspan style="animation-delay:220ms">l</tspan><tspan style="animation-delay:242ms">d</tspan><tspan style="animation-delay:264ms">!</tspan></text>
 </svg>

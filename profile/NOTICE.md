@@ -1,4 +1,4 @@
-The profile layout and color palette follow [DenverCoder1's profile](https://github.com/DenverCoder1/DenverCoder1). The project cards are snapshots with descriptions adapted from the linked repositories.
+The Python profile and sidebar layout take inspiration from [anmol098](https://github.com/anmol098/anmol098) and [innng](https://github.com/innng/innng) in [Awesome GitHub Profile README](https://github.com/abhisheknaiidu/awesome-github-profile-readme). The project grid follows [DenverCoder1](https://github.com/DenverCoder1/DenverCoder1). The project cards are snapshots with descriptions adapted from the linked repositories.
 
 - [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) by Anurag Hazra
 - [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) by Jonah Lawrence
