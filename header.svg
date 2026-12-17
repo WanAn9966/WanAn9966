@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" width="1000" height="216" role="img" aria-labelledby="title">
+  <title id="title">Zhang Bo · AI Applications</title>
+  <style>
+    .name { fill: #101f38 }
+    .label { fill: #1456bd }
+    .base { fill: #f5f9ff }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #f0f6ff }
+      .label { fill: #85baff }
+      .base { fill: #0d1b30 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .wave { animation: enter 360ms ease-out }
+      @keyframes enter { from { opacity: 0; transform: translateX(12px) } }
+    }
+  </style>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.25" fill="#599dff" opacity=".33"/>
+    </pattern>
+    <linearGradient id="ink">
+      <stop stop-color="#62afff" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#398bff"/>
+      <stop offset=".74" stop-color="#2363ed"/>
+      <stop offset="1" stop-color="#70bbff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="216" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect class="base" width="1000" height="216"/>
+    <rect x="440" width="560" height="216" fill="url(#dots)"/>
+    <g class="wave" fill="none" stroke="url(#ink)" stroke-width="2">
+    <path d="M380 158 C525 158 540 8 660 48 S825 325 1030 18"/>
+    <path d="M380 156 C525 156 540 18 660 54 S825 307 1030 25"/>
+    <path d="M380 154 C525 154 540 28 660 60 S825 289 1030 32"/>
+    <path d="M380 152 C525 152 540 38 660 66 S825 271 1030 39"/>
+    <path d="M380 150 C525 150 540 48 660 72 S825 253 1030 46"/>
+    <path d="M380 148 C525 148 540 58 660 78 S825 235 1030 53"/>
+    <path d="M380 146 C525 146 540 68 660 84 S825 217 1030 60"/>
+    <path d="M380 144 C525 144 540 78 660 90 S825 199 1030 67"/>
+    <path d="M380 142 C525 142 540 88 660 96 S825 181 1030 74"/>
+    <path d="M380 140 C525 140 540 98 660 102 S825 163 1030 81"/>
+    <path d="M380 138 C525 138 540 108 660 108 S825 145 1030 88"/>
+    <path d="M380 136 C525 136 540 118 660 114 S825 127 1030 95"/>
+    <path d="M380 134 C525 134 540 128 660 120 S825 109 1030 102"/>
+    <path d="M380 132 C525 132 540 138 660 126 S825 91 1030 109"/>
+    <path d="M380 130 C525 130 540 148 660 132 S825 73 1030 116"/>
+    <path d="M380 128 C525 128 540 158 660 138 S825 55 1030 123"/>
+    <path d="M380 126 C525 126 540 168 660 144 S825 37 1030 130"/>
+    <path d="M380 124 C525 124 540 178 660 150 S825 19 1030 137"/>
+    <path d="M380 122 C525 122 540 188 660 156 S825 1 1030 144"/>
+    <path d="M380 120 C525 120 540 198 660 162 S825 -17 1030 151"/>
+    <path d="M380 118 C525 118 540 208 660 168 S825 -35 1030 158"/>
+    </g>
+    <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+      <text class="name" x="46" y="114" font-size="76" letter-spacing="-3" font-weight="700">Zhang Bo</text>
+      <text class="label" x="51" y="164" font-size="24" letter-spacing="4" font-weight="600">AI APPLICATIONS</text>
+    </g>
+  </g>
+</svg>
