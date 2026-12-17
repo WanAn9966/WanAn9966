@@ -3,8 +3,6 @@
   <img src="./header.svg" alt="AI Application Developer" width="490">
 </p>
 
-我用 **Java** 和 **Python** 开发后端服务和 AI 应用。最近在做[电商智能客服](https://github.com/WanAn9966/ai-customer-service)，尤其关注它什么时候该查知识库，什么时候该转给人工客服。
-
 <details open>
 <summary><h2>精选项目</h2></summary>
 
